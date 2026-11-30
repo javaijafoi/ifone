@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Rubik+Mono+One&family=Permanent+Marker&family=Bangers&family=Special+Elite&display=swap">
 <style>
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* Layout: one phone rig centred on a "desk"; each skin swaps the phone body, the home paradigm and the result format, not only colours. */
 :root{
   color-scheme:dark;--px-clip:polygon(0 15px,5px 15px,5px 10px,10px 10px,10px 5px,15px 5px,15px 0,calc(100% - 15px) 0,calc(100% - 15px) 5px,calc(100% - 10px) 5px,calc(100% - 10px) 10px,calc(100% - 5px) 10px,calc(100% - 5px) 15px,100% 15px,100% calc(100% - 15px),calc(100% - 5px) calc(100% - 15px),calc(100% - 5px) calc(100% - 10px),calc(100% - 10px) calc(100% - 10px),calc(100% - 10px) calc(100% - 5px),calc(100% - 15px) calc(100% - 5px),calc(100% - 15px) 100%,15px 100%,15px calc(100% - 5px),10px calc(100% - 5px),10px calc(100% - 10px),5px calc(100% - 10px),5px calc(100% - 15px),0 calc(100% - 15px));--px-pink:#ff77a8;
@@ -180,6 +181,7 @@ body[data-skin=f]{background:var(--zn-cyan) radial-gradient(#0003 1.5px,#0000 1.
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.a-row{opacity:1}}
 </style>
 <link rel="canonical" href="https://ifone.javaijafoi.dev/">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <meta name="author" content="Peter (javaijafoi)">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
@@ -199,6 +201,7 @@ body[data-skin=f]{background:var(--zn-cyan) radial-gradient(#0003 1.5px,#0000 1.
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://ifone.javaijafoi.dev/#app", "name": "iFone", "url": "https://ifone.javaijafoi.dev", "description": "Celular de mentira com os apps do mundo de #iHunt: cada app sorteia um resultado para usar na mesa de RPG. PWA que funciona offline.", "applicationCategory": "GameApplication", "operatingSystem": "Qualquer navegador moderno", "inLanguage": "pt-BR", "keywords": "iHunt, Fate, RPG de mesa, gerador aleatório, PWA", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "author": {"@id": "https://javaijafoi.dev/#peter"}, "codeRepository": "https://github.com/javaijafoi/ifone", "isPartOf": {"@id": "https://javaijafoi.dev/#website"}}, {"@type": "Person", "@id": "https://javaijafoi.dev/#peter", "name": "Peter", "alternateName": "javaijafoi", "url": "https://javaijafoi.dev", "sameAs": ["https://github.com/javaijafoi"]}, {"@type": "WebSite", "@id": "https://javaijafoi.dev/#website", "url": "https://javaijafoi.dev", "name": "California Dreams '88 // Peter's Arcade"}]}</script>
 </head>
 <body>
+<h1 class="sr-only">iFone: celular de mentira do mundo de #iHunt para sortear coisas na mesa de RPG</h1>
 
 
 <div id="bar" role="group" aria-label="Estilo do celular"></div>
